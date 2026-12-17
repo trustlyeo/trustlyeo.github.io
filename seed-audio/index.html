@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Seed Audio Prompt Template · Trust Lye-o</title>
+<meta name="description" content="Free Seed Audio 1.5 prompt template: re-voice HappyWan (or any AI video) clips with your own voice, clean sound and no music.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;700&display=swap">
+<style>
+:root{
+  --bg:#0c0a09; --panel:#16120f; --line:#2b2520; --ink:#ece6dc; --mute:#948b80; --red:#e0392c; --code:#100d0b;
+  --f-display:"Anton","Impact","Arial Narrow",sans-serif;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+  color-scheme:dark; box-sizing:border-box;
+}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));}
+.wrap{max-width:760px;margin:0 auto;padding-block:20px 80px}
+.brand{display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);padding-block:20px}
+.brand b{color:var(--ink);font-weight:700}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:8px;vertical-align:1px}
+h1{font-family:var(--f-display);font-weight:400;font-size:clamp(48px,11vw,104px);line-height:.92;letter-spacing:.005em;text-transform:uppercase;margin:24px 0 0;text-wrap:balance}
+h1 span{color:var(--red)}
+.lede{font-size:19px;max-width:36em;margin:18px 0 0}
+.lede em{color:var(--mute)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:28px 0 0}
+button.copy{font-family:var(--f-mono);font-weight:700;font-size:14px;letter-spacing:.1em;text-transform:uppercase;background:var(--red);color:#fff;border:0;border-radius:6px;padding:14px 22px;cursor:pointer}
+button.copy:hover{filter:brightness(1.08)} button.copy:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.hint{font-size:14px;color:var(--mute)}
+.why{margin:40px 0 0;padding:18px 20px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:6px}
+.why p{margin:0}
+.why p+p{margin-top:10px}
+h2{font-family:var(--f-display);font-weight:400;font-size:34px;letter-spacing:.01em;text-transform:uppercase;line-height:1.05;margin:56px 0 14px;text-wrap:balance}
+h3{font-family:var(--f-mono);font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin:28px 0 8px}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:16px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;counter-increment:s}
+.steps li::before{content:counter(s);font-family:var(--f-display);font-size:34px;line-height:1;color:var(--red)}
+.steps li p{margin:2px 0 0}
+.steps strong,.rules strong{color:#fff}
+code{font-family:var(--f-mono);font-size:.86em;background:var(--code);border:1px solid var(--line);border-radius:4px;padding:1px 6px;color:#d9d2c7;word-break:break-word}
+.rules{padding-left:20px;margin:0}
+.rules li{margin:0 0 10px}
+.code{position:relative;margin:14px 0 20px}
+.code pre{margin:0;background:var(--code);border:1px solid var(--line);border-radius:6px;padding:46px 16px 16px;overflow-x:auto;white-space:pre-wrap;word-break:break-word;font-family:var(--f-mono);font-size:13px;line-height:1.6;color:#d9d2c7}
+.code pre .f{color:var(--red)}
+.code button{position:absolute;top:8px;right:8px;font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:6px 10px;cursor:pointer}
+.code button:focus-visible{outline:2px solid var(--red)}
+.note{font-size:15px;color:var(--mute);margin:6px 0 0}
+footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;display:flex;flex-wrap:wrap;gap:10px 28px;font-family:var(--f-mono);font-size:13px;letter-spacing:.06em}
+footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--red)}
+footer span{color:var(--mute)}
+#fb{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);font-family:var(--f-mono);font-size:13px;padding:10px 16px;border-radius:6px}
+@media (prefers-reduced-motion:no-preference){button.copy{transition:filter .15s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><b>TRUST LYE-O</b><span><i class="dot"></i>Free template</span></div>
+  <h1>Seed Audio <span>prompt</span> template</h1>
+  <p class="lede">Re-voice any AI video clip in Seed Audio 1.5: your character's voice, real sound effects, no music. This is the exact structure I use for every HappyWan clip. <em>Free, no sign-up.</em></p>
+  <div class="cta"><button class="copy" type="button" data-copy="tpl">Copy the template</button><span class="hint">Fill in the brackets, or let Claude fill them for you (prompt below).</span></div>
+
+  <div class="why">
+    <p><strong>Why I need this.</strong> In my tests HappyWan added background music even when the prompt banned it, and it picked voices I didn't ask for. The picture and the lip movement were great, so I keep the video and rebuild the sound in Seed Audio 1.5.</p>
+  </div>
+
+  <h2>The fix, step by step</h2>
+  <ol class="steps">
+    <li><p><strong>Generate in HappyWan</strong> with your lines in the prompt. The music will probably be there, but the lips already move to your words.</p></li>
+    <li><p><strong>Measure the timings</strong> while the original audio is still on: the cuts, when each line is spoken, when each hit lands. Or let Claude do it (prompt below).</p></li>
+    <li><p><strong>Remove the audio track</strong> so the old music can't leak into the new sound: <code>ffmpeg -i in.mp4 -an -c:v copy out.mp4</code> (no re-encode), or mute it in your editor and export.</p></li>
+    <li><p><strong>Open Seed Audio 1.5 → Omni audio.</strong> In Dreamina: AI Audio → Seed Audio 1.5 → Omni audio. Attach the silent video and a 10–20 s voice sample for each character (clean speech, no music).</p></li>
+    <li><p><strong>Paste the filled template.</strong> Insert the voice tags (<code>@audio1</code>) through the @ menu, don't type them. Don't press "Enhance prompt".</p></li>
+    <li><p><strong>Put the new track under the picture</strong> in your editor and export.</p></li>
+  </ol>
+
+  <h3>Two rules I learned the hard way</h3>
+  <ul class="rules">
+    <li><strong>Re-voice every generation.</strong> When I extended from a clean, re-voiced clip, HappyWan added the music again. One more step each time, but it works.</li>
+    <li><strong>Extend only once in a row.</strong> In my tests the second HappyWan extension in a row fell apart visually. One good extension, then start fresh.</li>
+  </ul>
+
+  <h2>The template</h2>
+  <p class="note">Everything in <span style="color:var(--red)">{curly brackets}</span> is yours to fill. Add or delete timeline lines as you need.</p>
+  <div class="code"><button type="button" data-copy="tpl">Copy</button><pre id="tpl">Create the complete soundtrack for the uploaded video, perfectly in sync with what happens on screen: every sound starts exactly when its action is visible, and every line matches the speaker's lip movement.
+
+[Scene: <span class="f">{time of day}</span>, <span class="f">{the place: what it looks like and how it sounds — size, materials, echo}</span>. <span class="f">{one line on what happens in this clip}</span>. Real location sound, as if recorded on set.]
+
+Voices:
+<span class="f">{CHARACTER 1}</span>: <span class="f">{who they are, age}</span>. Their voice is the voice of @audio1 — the same timbre, the same accent. @audio1 is only a sample of how their voice sounds; they say only the lines below. <span class="f">{how they speak in this scene: pace, mood, volume}</span>.
+<span class="f">{CHARACTER 2}</span>: <span class="f">{who they are}</span> — <span class="f">{describe the voice in words if you have no sample: age, accent, texture}</span>.
+<span class="f">{EXTRAS}</span>: <span class="f">{who they are}</span> — <span class="f">{grunts, murmurs, gasps}</span>, no words.
+
+[<span class="f">0.0</span>s:<span class="f">0.9</span>s] <span class="f">{the sound of the action on screen}</span>.
+[<span class="f">1.1</span>s:<span class="f">1.3</span>s] <span class="f">{a hit or impact — one short, loud sound}</span>.
+[<span class="f">2.9</span>s:<span class="f">4.0</span>s] <span class="f">{CHARACTER 1}</span>, <span class="f">{how}</span>: "<span class="f">{exact line}</span>"
+[<span class="f">4.4</span>s:<span class="f">4.9</span>s] <span class="f">{CHARACTER 2}</span>, <span class="f">{how}</span>: "<span class="f">{exact line}</span>"
+[<span class="f">5.0</span>s:<span class="f">6.0</span>s] <span class="f">{reactions, footsteps, objects}</span>.
+
+Under everything, all the way through: <span class="f">{the room tone — crowd murmur, rain, traffic, the echo of the space}</span>.
+
+Only <span class="f">{CHARACTER 1}</span> and <span class="f">{CHARACTER 2}</span> speak, each line exactly once, exactly as written. Dialogue, sound effects and ambience only. No music, no score, no narration.</pre></div>
+
+  <h3>What makes it work</h3>
+  <ul class="rules">
+    <li><strong>Timestamps in this format:</strong> <code>[1.1s:1.3s]</code>. A line's window is when the lips move on screen.</li>
+    <li><strong>"Only a sample of how their voice sounds."</strong> Without this sentence the words from your voice sample can leak into the new track.</li>
+    <li><strong>Describe what is on screen, not what you wrote in the video prompt.</strong> The video model sometimes moves a line or a hit. The sound has to follow the picture.</li>
+    <li><strong>The ambience gets no timestamp.</strong> It runs under everything.</li>
+    <li><strong>Keep the last line word for word.</strong> It's what keeps the music out.</li>
+  </ul>
+
+  <h2>Let Claude fill it in</h2>
+  <p class="note">Upload the clip <strong>with its original audio</strong> (code execution and file upload on). Claude measured the timings for me from the clip itself; if your chat can't, give it the times yourself.</p>
+  <div class="code"><button type="button" data-copy="helper">Copy</button><pre id="helper">I'm attaching an AI video clip with its original audio, my script with the exact lines, and a Seed Audio 1.5 prompt template (below).
+
+Using code, measure:
+1. every hard cut, in seconds;
+2. when each line is actually spoken — start and end to 0.1 s, from the speech in the original audio and the lip movement;
+3. when each hit, fall or impact lands — check frames every 0.125 s and the spikes in the audio.
+
+Then fill in the template with these timestamps. Describe only what is actually on screen, even where it differs from my script. Keep the last line of the template word for word.
+
+Characters and voice samples:
+@audio1 = {CHARACTER 1}
+{CHARACTER 2} = no sample, describe the voice in words
+
+[paste the template here]</pre></div>
+
+  <h2>A prompt that worked</h2>
+  <p class="note">From my HappyWan test: a 17-second fight, two speakers, a voice sample for one of them. The music was gone and the voice was the one I wanted.</p>
+  <div class="code"><button type="button" data-copy="example">Copy</button><pre id="example">Create the complete soundtrack for the uploaded video, perfectly in sync with what happens on screen: every sound starts exactly when its action is visible, and every line matches the speaker's lip movement.
+
+[Scene: night, a grand old Russian restaurant on Brighton Beach — a huge hall of dark carved wood, crystal chandeliers and a glowing glass dance floor, with a balcony above it. A 78-year-old Russian grandmother in a yellow tracksuit fights a ring of about thirty masked bodyguards with a house slipper, while she argues about cold borscht with the old restaurant owner up on the balcony. A big room with a long, warm echo. Real location sound, as if recorded on set.]
+
+Voices:
+ZINA: a Russian grandmother of 78. Her voice is the voice of @audio1 — the same timbre, the same strong Russian accent. @audio1 is only a sample of how her voice sounds; she says only the lines below. Low, smoky, slow and unimpressed, never out of breath; rolled R's, every English word clear.
+BORIS: the restaurant owner, a heavyset old man in his seventies — a wheezy, furious bellow, a Brooklyn accent with a Russian accent underneath, his voice echoing down from the balcony.
+THE BODYGUARDS: big men — roars, grunts, yelps and groans, no words.
+
+[0.0s:0.9s] A big bodyguard charges in and swings a wide punch with a hoarse roar; his shoes squeak on the glass; the whoosh of his fist passing over her head as she ducks.
+[1.1s:1.3s] A loud, flat leather SMACK of the slipper across his cheek.
+[1.3s:2.0s] He yelps and groans as he spins around and drops.
+[2.0s:2.4s] His heavy body thuds onto the glass floor and slides with a squeak; the chandelier crystals tinkle.
+[2.4s:2.9s] He groans on the floor; the ring of men murmurs.
+[2.9s:4.0s] ZINA, flat, looking down at him: "That's from your mother."
+[4.4s:4.9s] BORIS, a furious bellow from the balcony: "Zina!"
+[5.6s:7.3s] BORIS goes on, outraged: "It was ONE bowl of borscht!"
+[7.3s:8.0s] Below, the men mutter; the fallen man groans; the waiter's tray of glasses rattles.
+[8.0s:9.7s] ZINA calls up to the balcony, loud and unhurried: "Borscht was COLD, Boris!"
+[10.2s:12.8s] BORIS bellows down, wheezing with rage: "Is SUMMER borscht, Zina!"
+[13.2s:14.1s] ZINA, flat and final: "Is December."
+[14.0s:14.4s] A man's hand slaps onto her shoulder; her tracksuit rustles.
+[14.7s:14.9s] A sharp leather SMACK of the slipper on his forehead.
+[14.9s:15.8s] He yelps and stumbles backwards, his shoes squealing on the glass.
+[15.8s:17.0s] He sits down hard on the glass with a heavy thump and groans; the ring of men mutters and shifts.
+
+Under everything, all the way through: the low murmur and shuffling of the thirty bodyguards, leather shoes squeaking on glass, the faint tinkle of chandelier crystals, the long echo of the big hall.
+
+Only ZINA and BORIS speak, each line exactly once, exactly as written. Dialogue, sound effects and ambience only. No music, no score, no narration.</pre></div>
+
+  <footer>
+    <span>Made by Trust Lye-o</span>
+    <a href="https://www.youtube.com/@trustlye-o">YouTube</a>
+    <a href="https://www.instagram.com/trustlyeo">Instagram</a>
+    <a href="https://trustlyeo.github.io/">Character card template</a>
+    <a href="https://trustlyeo.github.io/lye-o-workflow.zip">Free workflow skill</a>
+  </footer>
+</div>
+<div id="fb" role="status" aria-live="polite" hidden></div>
+<script>
+(function(){
+  var fb=document.getElementById('fb'), t;
+  function say(m){fb.textContent=m;fb.hidden=false;clearTimeout(t);t=setTimeout(function(){fb.hidden=true},1600);}
+  function fallback(text){
+    var ta=document.createElement('textarea');ta.value=text;ta.setAttribute('readonly','');
+    ta.style.position='absolute';ta.style.left='-9999px';document.body.appendChild(ta);ta.select();
+    var ok=false;try{ok=document.execCommand('copy');}catch(e){}
+    document.body.removeChild(ta);return ok;
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var el=document.getElementById(b.getAttribute('data-copy'));var text=el.innerText;
+      if(navigator.clipboard&&window.isSecureContext){
+        navigator.clipboard.writeText(text).then(function(){say('Copied');},function(){say(fallback(text)?'Copied':'Select the text and copy it');});
+      }else{say(fallback(text)?'Copied':'Select the text and copy it');}
+    });
+  });
+})();
+</script>
+</body>
+</html>
